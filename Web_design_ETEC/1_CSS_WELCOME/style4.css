@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+p{
+    width: 400px;
+    color: white;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: powderblue;
+    border: 1px solid black;
+    padding: 40px 0;
+    position: relative;
+    left: 100px;
+    top: 100px;
+}
+
+.container1{
+    position: absolute;
+    left: 400px;
+    top: 400px;
+    background-color: blue;
+}
